@@ -17,8 +17,8 @@ A complete, production-style **Online Complaint Management System** built strict
 
 ## Project Files
 - `index.html` — Application shell and semantic views/modals
-- `css/styles.css` — Responsive CSS3 design system with light/dark themes and print styles
-- `js/data.js` — Domain configuration, SLA matrix, seed records, and `localStorage` persistence manager
-- `js/charts.js` — Pure HTML5 Canvas 2D chart rendering module
-- `js/app.js` — Main application controller, validation, workflow transitions, and exports
+- `styles.css` — Responsive CSS3 design system with light/dark themes and print styles
+- `data.js` — Domain configuration, SLA matrix, seed records, and `localStorage` persistence manager
+- `charts.js` — Pure HTML5 Canvas 2D chart rendering module
+- `app.js` — Main application controller, validation, workflow transitions, and exports
 - `report/OCMS_Project_Report.html` & `report/OCMS_Project_Report.pdf` — Complete 100-page academic & engineering project report
